@@ -1,0 +1,47 @@
+[paths]
+ffmpeg = "ffmpeg"
+ffprobe = "ffprobe"
+llama_server = "llama-b10686-bin-win-cuda-12.4-x64/llama-server.exe"
+context = "takaneko_stt_context.yaml"
+work_dir = ".work"
+
+[audio]
+sample_rate = 16000
+channels = 1
+
+[chunking]
+target_duration_seconds = 600
+silence_db = -35
+silence_min_duration = 0.5
+
+[transcription]
+model = "kotoba-tech/kotoba-whisper-v2.0-faster"
+fallback_model = "large-v3"
+language = "ja"
+device = "cuda"
+compute_type = "float16"
+condition_on_previous_text = false
+
+[translation]
+model_path = "models/qwen2.5-7b-instruct-q4_k_m.gguf"
+comparison_model_path = "models/C3TR-Adapter-Q3_k_m.gguf"
+source_language = "Japanese"
+target_language = "English"
+batch_size = 12
+temperature = 0.1
+top_p = 0.9
+context_size = 4096
+gpu_layers = "all"
+fit = false
+flash_attention = true
+cache_type_k = "q8_0"
+cache_type_v = "q8_0"
+parallel_slots = 1
+host = "127.0.0.1"
+port = 8123
+max_chars_per_line = 42
+max_lines_per_block = 2
+
+[output]
+encoding = "utf-8"
+

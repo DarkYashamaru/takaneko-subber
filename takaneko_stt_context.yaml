@@ -1,0 +1,266 @@
+# 高嶺のなでしこ / Takane no Nadeshiko
+# Context optimized for Japanese speech-to-text cleanup, subtitle translation, and local LLM prompting.
+# Verified/assembled: 2026-08-29
+
+context:
+  purpose: >
+    Use this knowledge when transcribing, correcting, or translating audio about the
+    Japanese idol group 高嶺のなでしこ. Prefer the canonical spellings below when the
+    spoken pronunciation plausibly matches a member, group term, or song title.
+  as_of: "2026-08-29"
+  language: "ja-JP"
+
+group:
+  canonical_name: "高嶺のなでしこ"
+  reading: "たかねのなでしこ"
+  romanization: "Takane no Nadeshiko"
+  aliases:
+    - "たかねこ"
+    - "タカネコ"
+    - "TAKANEKO"
+  formed: "2022-08"
+  type: "Japanese female idol group"
+  sound_producer: "HoneyWorks"
+  agency: "TWIN PLANET"
+  label: "Victor Entertainment / JVC Kenwood Victor Entertainment"
+  current_member_count: 9
+  captain: "籾山ひめり"
+
+transcription_rules:
+  - "Do not translate 高嶺のなでしこ literally when it is the group name; output 高嶺のなでしこ or Takane no Nadeshiko."
+  - "たかねこ/タカネコ usually means the group nickname TAKANEKO, not a literal 'cat' expression."
+  - "Do not translate member names by the literal meaning of their kanji."
+  - "When phonetics closely match a listed member, prefer the canonical member spelling over a more common Japanese reading."
+  - "Preserve HoneyWorks exactly as a proper name. ハニワ may refer to HoneyWorks in idol/music context."
+  - "Do not infer who is speaking from voice alone. Only normalize a member name when the audio/text actually indicates it."
+  - "Birth dates are preferred over ages because ages become outdated."
+
+members:
+  - canonical: "城月菜央"
+    spaced: "城月 菜央"
+    reading: "きづき なお"
+    romanization: "KIZUKI NAO"
+    color: "黄色"
+    birth_date: "2003-12-25"
+    birthplace: "埼玉県"
+    height_cm: 153
+    stt_variants:
+      - "きづきなお"
+      - "きずきなお"
+      - "Kizuki Nao"
+    important_note: "城月 is read きづき (Kizuki), not しろつき/じょうげつ."
+
+  - canonical: "涼海すう"
+    spaced: "涼海 すう"
+    reading: "すずみ すう"
+    romanization: "SUZUMI SU"
+    color: "水色"
+    birth_date: "2007-08-22"
+    birthplace: "大阪府"
+    height_cm: 148
+    known_aliases:
+      - "すぅにゃ"
+    stt_variants:
+      - "すずみすう"
+      - "すずみすー"
+      - "Suu Suzumi"
+      - "Suzumi Su"
+    important_note: "涼海 is read すずみ (Suzumi). Given name すう is commonly elongated in speech."
+
+  - canonical: "橋本桃呼"
+    spaced: "橋本 桃呼"
+    reading: "はしもと ももこ"
+    romanization: "HASHIMOTO MOMOKO"
+    color: "濃いピンク"
+    birth_date: "2003-06-28"
+    birthplace: "山口県"
+    height_cm: 160
+    stt_variants:
+      - "はしもとももこ"
+      - "Hashimoto Momoko"
+      - "Momoko Hashimoto"
+    important_note: "桃呼 is read ももこ (Momoko)."
+
+  - canonical: "葉月紗蘭"
+    spaced: "葉月 紗蘭"
+    reading: "はづき さあら"
+    romanization: "HAZUKI SAARA"
+    color: "白色"
+    birth_date: "2007-03-03"
+    birthplace: "三重県"
+    height_cm: 160
+    stt_variants:
+      - "はづきさあら"
+      - "はずきさあら"
+      - "Hazuki Saara"
+      - "Saara Hazuki"
+    important_note: "紗蘭 is read さあら (Saara), not Sara/Sharan."
+
+  - canonical: "東山恵里沙"
+    spaced: "東山 恵里沙"
+    reading: "ひがしやま えりさ"
+    romanization: "HIGASHIYAMA ERISA"
+    color: "オレンジ色"
+    birth_date: "2006-05-28"
+    birthplace: "岐阜県"
+    height_cm: 157
+    stt_variants:
+      - "ひがしやまえりさ"
+      - "Higashiyama Erisa"
+      - "Erisa Higashiyama"
+
+  - canonical: "日向端ひな"
+    spaced: "日向端 ひな"
+    reading: "ひなはた ひな"
+    romanization: "HINAHATA HINA"
+    color: "紫色"
+    birth_date: "2002-10-30"
+    birthplace: "神奈川県"
+    height_cm: 158
+    known_aliases:
+      - "ひなたま"
+    stt_variants:
+      - "ひなはたひな"
+      - "Hinahata Hina"
+      - "Hina Hinahata"
+    important_note: "日向端 is the rare surname ひなはた (Hinahata), not ひなた/ひゅうが."
+
+  - canonical: "星谷美来"
+    spaced: "星谷 美来"
+    reading: "ほしたに みくる"
+    romanization: "HOSHITANI MIKURU"
+    color: "赤色"
+    birth_date: "2003-11-06"
+    birthplace: "東京都"
+    height_cm: 161
+    known_aliases:
+      - "みくるん"
+    stt_variants:
+      - "ほしたにみくる"
+      - "Hoshitani Mikuru"
+      - "Mikuru Hoshitani"
+    important_note: "美来 is read みくる (Mikuru), not みらい/Mirai."
+
+  - canonical: "松本ももな"
+    spaced: "松本 ももな"
+    reading: "まつもと ももな"
+    romanization: "MATSUMOTO MOMONA"
+    color: "薄ピンク"
+    birth_date: "2002-10-12"
+    birthplace: "神奈川県"
+    height_cm: 159
+    known_aliases:
+      - "ももなん"
+    stt_variants:
+      - "まつもとももな"
+      - "Matsumoto Momona"
+      - "Momona Matsumoto"
+
+  - canonical: "籾山ひめり"
+    spaced: "籾山 ひめり"
+    reading: "もみやま ひめり"
+    romanization: "MOMIYAMA HIMERI"
+    color: "青色"
+    role: "captain"
+    birth_date: "2004-03-22"
+    birthplace: "栃木県"
+    height_cm: 158
+    stt_variants:
+      - "もみやまひめり"
+      - "Momiyama Himeri"
+      - "Himeri Momiyama"
+    important_note: "籾山 is read もみやま (Momiyama)."
+
+former_members:
+  - canonical: "春野莉々"
+    spaced: "春野 莉々"
+    reading: "はるの りり"
+    romanization: "HARUNO RIRI"
+    former_color: "緑色"
+    birth_date: "2004-01-16"
+    birthplace: "長野県"
+    height_cm: 158
+    status: "Former member; left the group on 2025-07-31."
+    use_for: "Older videos, interviews, songs, archival subtitles, and historical references."
+    stt_variants:
+      - "はるのりり"
+      - "Haruno Riri"
+      - "Riri Haruno"
+
+group_vocabulary:
+  - canonical: "HoneyWorks"
+    variants: ["ハニーワークス", "ハニワ"]
+    meaning: "Sound-producing creator unit associated with the group."
+  - canonical: "TWIN PLANET"
+    variants: ["ツインプラネット"]
+    meaning: "Management/agency name."
+  - canonical: "たかねこ"
+    variants: ["タカネコ", "TAKANEKO"]
+    meaning: "Common nickname/abbreviation for 高嶺のなでしこ."
+  - canonical: "カメねこ"
+    meaning: "Term used in official fan/live context; preserve spelling when heard."
+  - canonical: "推し"
+    reading: "おし"
+    meaning: "Favorite member/idol; normally keep as 'oshi' or translate contextually as favorite member."
+  - canonical: "推しメン"
+    reading: "おしめん"
+    meaning: "Favorite member."
+  - canonical: "メンカラ"
+    meaning: "Short for メンバーカラー (member color)."
+  - canonical: "ペンライト"
+    meaning: "Concert light stick."
+
+song_and_release_vocabulary:
+  # Useful title priors for subtitle/STT correction.
+  - "美しく生きろ"
+  - "恋を知った世界"
+  - "可愛くてごめん"
+  - "メランコリックハニー"
+  - "初恋のこたえ。"
+  - "私より好きでいて"
+  - "Cute for life"
+  - "いつか私がママになったら"
+  - "モテチェン！"
+  - "アドレナリンゲーム"
+  - "アイのウイルス"
+  - "ライフクエスト"
+  - "アイドル衣装"
+  - "この世界は嘘でできている"
+  - "花は誓いを忘れない"
+  - "I'M YOUR IDOL"
+  - "初恋のひと。"
+  - "決戦スピリット"
+  - "僕らの青"
+  - "ハートブーケ"
+  - "ファンサ"
+  - "見上げるたびに、恋をする。"
+
+normalization_examples:
+  - heard: "きずきなお"
+    output: "城月菜央"
+  - heard: "すずみすー"
+    output: "涼海すう"
+  - heard: "はずきさら"
+    output: "葉月紗蘭"
+    note: "If the context clearly refers to the member, prefer 紗蘭 and the reading さあら."
+  - heard: "ひなたひな"
+    output: "日向端ひな"
+    note: "Only when group/member context makes Hinahata Hina likely."
+  - heard: "ほしたにみらい"
+    output: "星谷美来"
+    note: "The member's given name is read みくる."
+  - heard: "たかねこ"
+    output: "高嶺のなでしこ"
+    note: "Expand only if your output style calls for full group names; otherwise たかねこ is valid."
+
+minimal_prompt:
+  text: >
+    The recording concerns the Japanese idol group 高嶺のなでしこ (Takane no Nadeshiko,
+    nickname たかねこ). When correcting Japanese STT, prioritize these current member
+    names and readings: 城月菜央（きづき なお）, 涼海すう（すずみ すう）,
+    橋本桃呼（はしもと ももこ）, 葉月紗蘭（はづき さあら）,
+    東山恵里沙（ひがしやま えりさ）, 日向端ひな（ひなはた ひな）,
+    星谷美来（ほしたに みくる）, 松本ももな（まつもと ももな）,
+    籾山ひめり（もみやま ひめり）. Former member 春野莉々（はるの りり）
+    may appear in older material. Preserve proper names and song titles rather than
+    translating their kanji literally.

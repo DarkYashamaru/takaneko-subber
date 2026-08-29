@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+.work/
+output/
+
+models/*.gguf
+models/asr/**
+!models/asr/.gitkeep
+
+llama-b*-bin-win-*/
