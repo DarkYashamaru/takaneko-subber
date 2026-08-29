@@ -8,6 +8,24 @@ htmlcov/
 .work/
 output/
 
+# Local video fixtures and source media
+*.[mM][pP]4
+*.[mM][kK][vV]
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[aA][vV][iI]
+*.[mM]4[vV]
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
+*.[mM][tT][sS]
+*.[mM]2[tT][sS]
+*.[wW][mM][vV]
+*.[fF][lL][vV]
+*.[oO][gG][vV]
+*.[vV][oO][bB]
+*.[3][gG][pP]
+*.[3][gG][2]
+
 models/*.gguf
 models/asr/**
 !models/asr/.gitkeep
