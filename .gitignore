@@ -29,5 +29,9 @@ output/
 models/*.gguf
 models/asr/**
 !models/asr/.gitkeep
+models/punctuation/**
+!models/punctuation/.gitkeep
+models/diarization/**
+!models/diarization/.gitkeep
 
 llama-b*-bin-win-*/

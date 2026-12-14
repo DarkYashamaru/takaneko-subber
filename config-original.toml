@@ -1,0 +1,73 @@
+[paths]
+ffmpeg = "ffmpeg"
+ffprobe = "ffprobe"
+llama_server = "llama-b10686-bin-win-cuda-12.4-x64/llama-server.exe"
+context = "takaneko_stt_context.yaml"
+work_dir = ".work"
+asr_model = "models/asr/kotoba-whisper-v2.2"
+punctuation_model = "models/punctuation/pcs_47lang"
+diarization_pipeline = "models/diarization/speaker-diarization-3.1"
+diarization_segmentation = "models/diarization/segmentation-3.0"
+diarization_embedding = "models/diarization/wespeaker-voxceleb-resnet34-LM"
+diarization_japanese_segmentation = "models/diarization/callhome-jpn"
+
+[audio]
+sample_rate = 16000
+channels = 1
+
+[chunking]
+target_duration_seconds = 600
+silence_db = -35
+silence_min_duration = 0.5
+silence_search_window_seconds = 60
+
+[transcription]
+model_id = "kotoba-tech/kotoba-whisper-v2.2"
+language = "ja"
+device = "cuda"
+torch_dtype = "float16"
+attention = "sdpa"
+decoding_mode = "chunked" # "chunked" or "sequential"
+condition_on_prev_tokens = false
+stable_ts = false
+chunk_length_seconds = 15
+stride_length_seconds = 2.5
+num_beams = 1
+temperatures = [0.0]
+compression_ratio_threshold = 1.35
+logprob_threshold = -1.0
+no_speech_threshold = 0.6
+silence_padding_seconds = 0.5
+batch_sizes = [4, 2, 1]
+prompt_enabled = false
+prompt_max_chars = 240
+prompt_max_tokens = 72
+max_segment_duration_seconds = 8
+max_segment_characters = 36
+minimum_segment_duration_seconds = 1
+max_japanese_characters_per_second = 15
+minimum_hallucination_filter_characters = 3
+
+[translation]
+model_path = "models/qwen2.5-7b-instruct-q4_k_m.gguf"
+comparison_model_path = "models/C3TR-Adapter-Q3_k_m.gguf"
+source_language = "Japanese"
+target_language = "English"
+batch_size = 12
+max_retries = 1
+temperature = 0.1
+top_p = 0.9
+context_size = 4096
+gpu_layers = "all"
+fit = false
+flash_attention = true
+cache_type_k = "q8_0"
+cache_type_v = "q8_0"
+parallel_slots = 1
+host = "127.0.0.1"
+port = 8123
+max_chars_per_line = 42
+max_lines_per_block = 2
+
+[output]
+encoding = "utf-8"

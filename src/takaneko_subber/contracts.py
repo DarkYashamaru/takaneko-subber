@@ -20,6 +20,7 @@ class Segment:
     start: float
     end: float
     text: str
+    speaker_id: str | None = None
 
     def __post_init__(self) -> None:
         if self.start < 0:
@@ -31,11 +32,29 @@ class Segment:
 
 
 @dataclass(frozen=True, slots=True)
+class RejectedSegment:
+    segment: Segment
+    reason: str
+
+    def __post_init__(self) -> None:
+        if not self.reason.strip():
+            raise ValueError("rejection reason must not be blank")
+
+
+@dataclass(frozen=True, slots=True)
+class TranscriptionResult:
+    raw_segments: tuple[Segment, ...]
+    segments: tuple[Segment, ...]
+    rejected_segments: tuple[RejectedSegment, ...] = ()
+
+
+@dataclass(frozen=True, slots=True)
 class TranslatedSegment:
     start: float
     end: float
     source_text: str
     translated_text: str
+    speaker_id: str | None = None
 
     def __post_init__(self) -> None:
         if self.start < 0:
@@ -46,4 +65,3 @@ class TranslatedSegment:
             raise ValueError("source text must not be blank")
         if not self.translated_text.strip():
             raise ValueError("translated text must not be blank")
-
